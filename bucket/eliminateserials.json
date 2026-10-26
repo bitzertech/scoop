@@ -1,8 +1,8 @@
 {
-  "version": "2.2.0.0",
+  "version": "2.3.0.0",
   "description": "EliminateSerials by BITZER Electronics A/S",
   "url": "https://apprelease.blob.core.windows.net/eliminateserials-scoop/EliminateSerials.zip",
-  "hash": "f04733b65f7e7a38d91d91dcb4627ce2821e54274588450307a3798e7a433d5f",
+  "hash": "4c57dce0abfc9b76e19c5c017d025a2cf2906493d255d9608ed55fbcd2f1d847",
   "bin": "EliminateSerials.exe",
   "shortcuts": [
     [
